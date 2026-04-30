@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+      <nav>
+          <img src="images/update1.png" class="logo">
+        <ul id="sidemenu">
+      <li> <a href="#header">home</a> </li>  
+      <li> <a href="#about">about</a> </li>  
+      <li> <a href="#services">service</a> </li> 
+      <li> <a href="#portfolio">portfolio</a> </li>  
+      <li> <a href="#contact">contact</a> </li>      
+    <button class="close-btn" onclick="closemenu()">&times;</button>
+
+        </ul>
+        <button class="menu-btn" onclick="openmenu()">&#9776;</button>
+
+      </nav>
+      <div class="header-text">
+        <p>Video Editor/Digital Marketer </p>
+        <h1>Hi, I'm <span>Biruk</span>  <br>Afera  from Gondar University</h1>
+
+      </div>
+        </div>   
+    </div>
+<!---------------------about------------------------------------->
+    <div id="about">
+        <div class="container">
+      <div class="row">
+          <div class="about-col-1">  <img src="images/photo_2025-10-15_17-42-03.jpg" >
+            </div>
+           <div class="about-col-2"> <h1 class="sub-title">About me</h1>
+           <p>Hi, I’m Biruk Afera, a passionate and dedicated Computer Science student with a strong interest in video editing, graphic design, and digital marketing.
+
+My journey in computer science began with a deep curiosity about how computers work — from the microprocessor that powers a system to the operating systems that manage resources and make everything run smoothly. Over time, this curiosity grew into a passion for technology and creativity, inspiring me to explore both the technical and visual sides of computing.
+
+In addition to my studies, I’ve been learning to create engaging visual content using tools like CapCut and Photoshop, developing promotional videos and designs that express emotion, success, and brand identity. I enjoy blending technology with creativity — using design and marketing skills to communicate ideas that inspire and connect with people.
+
+I see every project as a learning opportunity — a step forward in my journey to become a well-rounded digital creator and tech professional. My goal is to continue growing, experimenting, and building digital experiences that make a real impact.</p>
+
+           <div class="tab-titles">
+         <p class="tab-links active-link " onclick="opentab('skills')">Skills</p>
+          <p class="tab-links" onclick="opentab('experiance')">Experiance</p>
+           <p class="tab-links" onclick="opentab('Education')">Education</p>
+           </div>
+
+           <div class="tab-contents active-tab" id="skills">
+           <ul>
+            <li> <span>Soft Skills</span> <br>Communication, Collaboration and Time Management</li>
+            <li> <span>Technical Skills</span> <br>Technical Skills in Programming</li>
+            <li> <span>Creative Skills</span> <br>In video editing and Digital marketing</li>
+           </ul>
+           </div>
+
+            <div class="tab-contents" id="experiance">
+           <ul>
+            <li> <span>2021 - current</span> <br>Freelance Digital Creator</li>
+            <li> <span>2024 - current</span> <br>video Editing and Digital Marketing</li>
+            <li> <span>2022 - current</span> <br> Computer Science Student Projects</li>
+           </ul>
+           </div>
+
+            <div class="tab-contents" id="Education" >
+           <ul>
+            <li> <span>2019 - 2022</span> <br>Gondar Fasiledes High School</li>
+            <li> <span>2022 - current</span> <br>University of Gondar Student In Computer Science</li>
+            <li> <span>2024 - current</span> <br>Video Editing and digital marketing Courses</li>
+           </ul>
+           </div>
+</div>
+      </div>
+</div>
+
+    </div>
+   <!---------------------------services---------------------------------> 
+   <div id="services">
+    <div class="container">
+   <h1 class="sub-title">My Services</h1>
+   <div class="services-list">
+     <div>
+      <i class="fas fa-code"></i>
+      <h2>Video Editing & Motion Design</h2>
+      <p>I create engaging and professional videos for social media, promotions, and brands using tools like CapCut and Photoshop. My focus is on storytelling, smooth transitions, and creative visuals that capture attention and communicate messages clearly.</p>
+      <a href="#">Learn more</a>
+     </div>
+
+      <div>
+        <i class="fas fa-crop-alt"></i>
+      <h2>Digital Marketing & Content Strategy</h2>
+      <p>I help individuals and small businesses grow their online presence by creating visual campaigns, planning social media strategies, and using creative content to boost engagement and reach.</p>
+      <a href="#">Learn more</a>
+     </div>
+
+      <div>
+        <i class="fab fa-app-store"></i>
+      <h2>Programming & Technical Solutions</h2>
+      <p>I provide basic programming and technical support services, including developing simple programs, debugging code, and helping with computer science–related projects. I use languages like C, Python, and Assembly, focusing on problem-solving, logic building, and efficient system understanding.</p>
+      <a href="#">Learn more</a>
+     </div>
+   </div>
+    </div>
+
+   </div>
+
+   <!-------------------portfolio------------------------->
+
+   <div id="portfolio">
+    <div class="container">
+      <h1 class="sub-title">My portfolio</h1>
+    <div class="work-list">
+      <div class="work">
+        <img src="images/pexels-luis-gomes-166706-546819.jpg" class="program1">
+        <div class="layer">
+          <h3>Programmer</h3>
+          <p>
+            Programming is the process of designing and writing code to create software, applications, and systems.
+          </p>
+          
+
+        </div>
+
+      </div>
+      <div class="work">
+        <img src="images/pexels-alexfu-1767783.jpg" class="program2">
+        
+        <div class="layer">
+          <h3>Video Editing</h3>
+          <p>
+            Video Editing is the process of assembling video footage, audio, and effects in to a final product.
+          </p>
+          
+
+        </div>
+      </div>
+      <div class="work">
+        <img src="images/pexels-canvastudio-3194519.jpg" class="program3">
+       
+
+        <div class="layer">
+          <h3>Digital Marketing</h3>
+          <p>
+            Digital Marketing is the promotion of products or brands via electronic media like social media.
+          </p>
+          
+
+        </div>
+      </div>
+
+    </div>
+
+    <a href="#" class="btn">See More</a>
+    </div>
+
+   </div>
+
+   <!-----------------------------contact------------------------------------>
+
+   <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact Me</h1>   
+          <p>birukafera@gmail.com</p>
+          <p>0944900385</p>
+          <div class="social-icons">
+           <a href="https://www.facebook.com/profile.php?id=61563979341520"> <ion-icon name="logo-facebook"></ion-icon> </a>
+           <a href="https://www.instagram.com/biruka121921/"> <ion-icon name="logo-instagram"></ion-icon> </a>
+           <a href="https://x.com/BirukAfera?t=bI8jdmLx5j83xy_efJuzhA&s=09"><ion-icon name="logo-twitter"></ion-icon></a>
+           <a href="https://wa.me/qr/FURQG4YU5TR7A1"> <ion-icon name="logo-whatsapp"></ion-icon> </a>
+          </div>
+          
+        </div>
+        <div class="contact-right">
+           <form>
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+           </form>
+        </div>
+
+
+      </div>
+
+    </div>
+   <div class="copyright">
+    <p>copyright @ biruk. </p>
+   </div>
+   </div>
+
+    <script>
+
+        var tablinks=document.getElementsByClassName("tab-links")
+        var tabcontents=document.getElementsByClassName("tab-contents")
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link")
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab")
+            }
+            event.currentTarget.classList.add("active-link")
+            document.getElementById(tabname).classList.add("active-tab")
+        }
+    </script>
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+      function openmenu(){
+        sidemenu.style.right = "0";
+      }
+      function closemenu(){
+        sidemenu.style.right = "-200px";
+      }
+    </script>
+
+
+
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
